@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>💰 Smart Expense Tracker</h1>
+
+    <!-- Expense Form -->
+    <div class="form">
+        <input type="text" id="title" placeholder="Expense Title">
+        <input type="number" id="amount" placeholder="Amount (₹)">
+        <button onclick="addExpense()">Add Expense</button>
+    </div>
+
+    <!-- Expense List -->
+    <ul id="expense-list"></ul>
+
+    <!-- Summary -->
+    <div class="summary">
+        <h2>Total: ₹<span id="total">0</span></h2>
+        <button onclick="getAIAdvice()">Get AI Advice 🤖</button>
+        <p id="ai-result"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
